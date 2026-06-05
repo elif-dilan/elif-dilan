@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**elif-dilan/elif-dilan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Elif 👋
 
-Here are some ideas to get you started:
+Junior Data Analyst focused on SQL, Tableau, Power BI and business analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- SQL
+- PostgreSQL
+- Tableau
+- Power BI
+- Python (Pandas)
+
+## Current Focus
+- Funnel Analysis
+- Cohort Retention
+- Behavioral Analytics
+- Data Storytelling
+
+## Projects
+- Game Revenue Analysis
+- Customer & Revenue Analytics Dashboards
+
+## Tableau Public
+https://public.tableau.com/app/profile/elif.dilan.yar./vizzes
